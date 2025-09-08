@@ -1,0 +1,150 @@
+{
+  "General": [
+    { "label": "Form title China Visa Application Saved", "answer": "Saved" },
+    { "label": "Ludwig Andersson Time to complete: 9 minutes and 44 seconds", "answer": "Time to complete" }
+  ],
+  "1 Personal Information": [
+    { "label": "1.1A Family name (as shown on your passport, if any)：", "answer": "N/A" },
+    { "label": "1.1B Given name(s) (as shown on your passport, if any)：", "answer": "Ludwig" },
+    { "label": "1.1C Other name(s) or Former name(s)：", "answer": "Magnusson" },
+    { "label": "1.1D Chinese name (in Chinese, if any):", "answer": "" },
+    { "label": "1.2A Date of birth", "answer": "1993/05/09" },
+    { "label": "1.3A Gender:", "answer": "Male" },
+    { "label": "1.4A Country/region：", "answer": "Sweden" },
+    { "label": "1.4B Province/State：", "answer": "Skane" },
+    { "label": "1.4C City：", "answer": "Malmoe" },
+    { "label": "1.5A Marital status:", "answer": "Single" },
+    { "label": "1.6A Current nationality：", "answer": "Sweden" },
+    { "label": "1.6B ID number in the country of nationality：", "answer": "N/A" },
+    { "label": "1.6C Do you have any other nationality:", "answer": "No" },
+    { "label": "1.6F Do you have permanent resident status in any other country or region?：", "answer": "No" },
+    { "label": "Have you ever had any other nationalities or resident status?:", "answer": "No" },
+    { "label": "1.7A Type of passport/travel document:", "answer": "Ordinary" },
+    { "label": "1.7B Passport/travel document number:", "answer": "1234567" },
+    { "label": "1.7C Issuing country/region of the passport/travel document:", "answer": "Sweden" },
+    { "label": "1.7D Place of issue:", "answer": "Polismyndigheten (Malmoe)" },
+    { "label": "1.7E Expiration date(Please make sure your passport will be valid for no less than 6 months.):", "answer": "2029/10/29" }
+  ],
+  "2 Type of Visa": [
+    { "label": "2.1 The type of visa that you are applying for and the main purpose of your visit to China", "answer": "(M) Commercial and trade activities" },
+    { "label": "2.2 Service type", "answer": "Normal" },
+    { "label": "2.3A Visa validity of your application (months)", "answer": "12" },
+    { "label": "2.3B Maximum duration of stay of your a", "answer": "20" },
+    { "label": "2.3C Entries of your application", "answer": "Multiple" }
+  ],
+  "3 Work Information": [
+    { "label": "3.1 Current occupation", "answer": "Company employee" },
+    { "label": "3.2 Work experience in the past five years", "answer": "N/A" },
+    { "label": "3.2A Date from", "answer": "2019/03" },
+    { "label": "Date to", "answer": "2025/04" },
+    { "label": "3.2B Name of your employer Please fill in the full name of the employer without abbreviations.", "answer": "Alla Visum" },
+    { "label": "Address of your employer", "answer": "Kungsgatan 37" },
+    { "label": "Telephone number of your employer", "answer": "04045758525" },
+    { "label": "3.2C Supervisor's name", "answer": "Sharon Lu" },
+    { "label": "Supervisor's telephone number", "answer": "04045465785" },
+    { "label": "3.2D Position", "answer": "Head of Sales" },
+    { "label": "3.2E Duty", "answer": "Sale" }
+  ],
+  "4. Education": [
+    { "label": "4.1 Highest diploma/degreeNot applicable", "answer": "UCLA" },
+    { "label": "4.1A Name of institute of education", "answer": "UCLA" },
+    { "label": "4.1B Diploma/degree", "answer": "Master's degree or equivalent" },
+    { "label": "4.1C Major", "answer": "Communication" }
+  ],
+  "5 Family information": [
+    { "label": "5.1 Current home address", "answer": "Drottningholmsvägen 5" },
+    { "label": "5.2 Phone number", "answer": "045645484" },
+    { "label": "5.3 Mobile phone number", "answer": "046546540" },
+    { "label": "5.4 Email", "answer": "anderssonjludwig@gmail.com" },
+    { "label": "5.5E Do you have any immediate relatives in China", "answer": "No" }
+ ],
+     "5.5A Spouse": [
+        { "label": "Family name", "answer": "Parti" },
+        { "label": "Given name", "answer": "Izabella" },
+        { "label": "Nationality", "answer": "Sweden" },
+        { "label": "Occupation", "answer": "Student" },
+        { "label": "Date of birth", "answer": "1992/07/25" },
+        { "label": "Country of birth", "answer": "Switzerland" },
+        { "label": "City", "answer": "Basel" },
+        { "label": "Address", "answer": "Drottningholmsvägen 5" }
+    ],
+     "5.5B Father": [
+        { "label": "【Father】Not applicable", "answer": "false" },
+        { "label": "Family name", "answer": "Andersson" },
+        { "label": "Given name", "answer": "Jan" },
+        { "label": "Nationality", "answer": "Sweden" },
+        { "label": "Date of birth", "answer": "1959/05/12" },
+        { "label": "Is your father in China?", "answer": "No" }
+    ],
+     "5.5C Mother": [
+        { "label": "【Mother】Not applicable", "answer": "false" },
+        { "label": "Family name", "answer": "Andersson" },
+        { "label": "Given name", "answer": "Lizbeth" },
+        { "label": "Nationality", "answer": "Sweden" },
+        { "label": "Date of birth", "answer": "1962/09/11" },
+        { "label": "Is your mother in China?", "answer": "No" }
+    ],
+     "5.5D Children": [
+        { "label": "【Children】Not applicable", "answer": "true" },
+        { "label": "Family name", "answer": "Andersson" },
+        { "label": "Given name", "answer": "Lizbeth" },
+        { "label": "Nationality", "answer": "Sweden" },
+        { "label": "Date of birth", "answer": "1962/09/11" }
+    ],
+  
+  "6. Information on your travel": [
+    { "label": "6.1A Date of arrival The system only accepts visa applications for entry dates within the next 90 days. Applications submitted outside of this period will not be processed.", "answer": "20250920" },
+    { "label": "6.1B Arrival train/ship/flight No.", "answer": "SK721" },
+    { "label": "6.1C The city of your destination", "answer": "Shanghai" },
+    { "label": "District/county", "answer": "Pudong" },
+    { "label": "6.1D City to stay", "answer": "Shanghai" },
+    { "label": "District/county", "answer": "Pudong" },
+    { "label": "6.1E Address to stay", "answer": "wohangj2´112" },
+    { "label": "6.1F Date of arrival", "answer": "20250920" },
+    { "label": "6.1G Date of departure", "answer": "20250931" },
+    { "label": "6.1H Date of departure", "answer": "20250931" },
+    { "label": "6.1J Departure train/ship/flight No.", "answer": "SK123" },
+    { "label": "6.1K City of departure", "answer": "Shanghai" },
+    { "label": "District/county of departure", "answer": "Pudong" },
+    { "label": "6.2 Inviting person/contact or organization in China", "answer": "false" },
+    { "label": "6.2A Name", "answer": "Alla Visum Shanghai" },
+    { "label": "6.2B (The contact person's) relationship with you", "answer": "Colleagues" },
+    { "label": "6.2C Phone No.", "answer": "+447889778794" },
+    { "label": "6.2D Email", "answer": "Sharon@allavisum.se" },
+    { "label": "6.2E Province/state", "answer": "Shanghai" },
+    { "label": "City", "answer": "Shanghai" },
+    { "label": "District/county", "answer": "Pudong" },
+    { "label": "6.2F Post code", "answer": "123124124" },
+    { "label": "6.3A Family name", "answer": "Andersson" },
+    { "label": "Given name", "answer": "Izabella" },
+    { "label": "6.3B （Emergency contact）Relationship with you", "answer": "Spouse" },
+    { "label": "6.3C Phone No.", "answer": "0708070807" },
+    { "label": "6.3D Email", "answer": "izabellaparti@hotmail.com" },
+    { "label": "6.4A Who will pay for this travel?", "answer": "Organization" },
+    { "label": "Name", "answer": "Alla Visum" },
+    { "label": "Relationship with you", "answer": "Employer" },
+    { "label": "Address", "answer": "Kungsgatan 37" },
+    { "label": "Country", "answer": "Sweden" },
+    { "label": "6.5A Are you traveling with someone who shares the same passport with you?", "answer": "No" }
+  ],
+  "7. Information on previous travel": [
+    { "label": "7.1 Have you ever been to China?", "answer": "No" },
+    { "label": "7.2A Have you ever gotten a Chinese visa?", "answer": "No" },
+    { "label": "7.3 Do you have any valid visas issued by other countries?", "answer": "No" },
+    { "label": "7.4A Have you traveled to any other country in the past 12 months?", "answer": "No" },
+    { "label": "7.4A Have you traveled to any other country in the past 12 months?", "answer": "Hong Kong, Australia, Japan, US, UK, France, DK, Switzerland, Germany" }
+  ],
+  "8. Other information": [
+    { "label": "8.1 Have you ever been refused a Chinese visa or denied entry into China?", "answer": "No" },
+    { "label": "8.2 Has your Chinese visa ever been canceled?", "answer": "No" },
+    { "label": "8.3 Have you ever entered China illegally, overstayed, or worked illegally in China?", "answer": "No" },
+    { "label": "8.4 Do you have any criminal record in China or any other country?", "answer": "No" },
+    { "label": "8.5 Do you have any serious mental disorders or infectious diseases?", "answer": "No" },
+    { "label": "8.6 Have you ever visited countries or regions in the past 30 days where there is an epidemic?", "answer": "No" },
+    { "label": "8.7 Do you have or have you ever been trained to have any special skill in terms of firearms, explosives, or nuclear devices, or in the biological or chemical fields?", "answer": "No" },
+    { "label": "8.8 Are you serving or have you ever served in the military?", "answer": "No" },
+    { "label": "8.9 Have you ever served or participated in any paramilitary organization, civil armed unit, guerrilla force, or rebel organization, or ever been a member of one?", "answer": "No" },
+    { "label": "8.10 Have you worked for any professional, social, or charitable organization?", "answer": "No" },
+    { "label": "8.11 Is there anything else you want to declare?", "answer": "No" }
+  ]
+}
